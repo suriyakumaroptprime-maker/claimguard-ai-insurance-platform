@@ -1,0 +1,40 @@
+# Secrets: configuration is passed at runtime, never copied into images
+.env
+.env.*
+!.env.example
+
+# Python / tooling
+.venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# VCS and editors
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Not needed by the backend image
+frontend/
+node_modules/
+.next/
+tests/
+sample/
+monitoring/
+uploads/
+database/
+documents/
+rag _pipline/
+
+# Training-only data and scripts (runtime artifacts live in app/ml/artifacts/)
+app/ml/training/
+
+# RAG evaluation datasets contain claim details (personal data)
+app/rag/evaluation/datasets/
+
+*.log

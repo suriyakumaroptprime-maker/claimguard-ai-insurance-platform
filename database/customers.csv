@@ -1,0 +1,21 @@
+customer_id,full_name,email,phone,city,state,policy_no,insurance_type
+CUS-H001,Arun Kumar,arun.kumar@example.com,9876501001,Chennai,Tamil Nadu,HOME
+CUS-H002,Priya Raman,priya.raman@example.com,9876501002,Coimbatore,Tamil Nadu,HOME
+CUS-H003,Karthik Raj,karthik.raj@example.com,9876501003,Madurai,Tamil Nadu,HOME
+CUS-H004,Meena S,meena.s@example.com,9876501004,Salem,Tamil Nadu,HOME
+CUS-H005,Vijay Anand,vijay.anand@example.com,9876501005,Trichy,Tamil Nadu,HOME
+CUS-M001,Rohit Sharma,rohit.sharma@example.com,9876502001,Chennai,Tamil Nadu,MOTOR
+CUS-M002,Divya Krishnan,divya.krishnan@example.com,9876502002,Bengaluru,Karnataka,MOTOR
+CUS-M003,Sanjay Kumar,sanjay.kumar@example.com,9876502003,Hyderabad,Telangana,MOTOR
+CUS-M004,Naveen Raj,naveen.raj@example.com,9876502004,Pune,Maharashtra,MOTOR
+CUS-M005,Harish B,harish.b@example.com,9876502005,Chennai,Tamil Nadu,MOTOR
+CUS-T001,Ananya Iyer,ananya.iyer@example.com,9876503001,Chennai,Tamil Nadu,TRAVEL
+CUS-T002,Rahul Menon,rahul.menon@example.com,9876503002,Kochi,Kerala,TRAVEL
+CUS-T003,Sneha Patel,sneha.patel@example.com,9876503003,Ahmedabad,Gujarat,TRAVEL
+CUS-T004,Aditya Verma,aditya.verma@example.com,9876503004,Delhi,Delhi,TRAVEL
+CUS-T005,Keerthana Rao,keerthana.rao@example.com,9876503005,Mysuru,Karnataka,TRAVEL
+CUS-HL001,Lakshmi Devi,lakshmi.devi@example.com,9876504001,Chennai,Tamil Nadu,HEALTH
+CUS-HL002,Nithin Joseph,nithin.joseph@example.com,9876504002,Kochi,Kerala,HEALTH
+CUS-HL003,Swetha Reddy,swetha.reddy@example.com,9876504003,Hyderabad,Telangana,HEALTH
+CUS-HL004,Manoj Kumar,manoj.kumar@example.com,9876504004,Bengaluru,Karnataka,HEALTH
+CUS-HL005,Ramesh Iyer,ramesh.iyer@example.com,9876504005,Chennai,Tamil Nadu,HEALTH

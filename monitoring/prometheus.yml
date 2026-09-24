@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: claimguard-api
+    metrics_path: /metrics
+    static_configs:
+      # FastAPI running on the host (uv run uvicorn app.main:app --port 8000)
+      - targets: ["host.docker.internal:8000"]

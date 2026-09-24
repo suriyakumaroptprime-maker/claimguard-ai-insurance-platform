@@ -1,0 +1,294 @@
+{
+  "source": "claimguard_synthetic_claims_100k.csv",
+  "group_column": "insurance_type",
+  "numerical": {
+    "customer_age": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 46.55101141598237,
+        "HOME": 46.408649991983324,
+        "MOTOR": 46.37862876254181,
+        "TRAVEL": 46.48570862436221
+      }
+    },
+    "policy_tenure_months": {
+      "method": "median",
+      "values": {
+        "HEALTH": 38.0,
+        "HOME": 37.0,
+        "MOTOR": 37.0,
+        "TRAVEL": 37.0
+      }
+    },
+    "previous_claim_count": {
+      "method": "median",
+      "values": {
+        "HEALTH": 1.0,
+        "HOME": 1.0,
+        "MOTOR": 1.0,
+        "TRAVEL": 1.0
+      }
+    },
+    "days_since_last_claim": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 757.1033446825555,
+        "HOME": 757.8485249318583,
+        "MOTOR": 755.4094983277593,
+        "TRAVEL": 757.9333729627979
+      }
+    },
+    "claim_submission_delay_days": {
+      "method": "median",
+      "values": {
+        "HEALTH": 6.0,
+        "HOME": 6.0,
+        "MOTOR": 6.0,
+        "TRAVEL": 6.0
+      }
+    },
+    "claim_amount": {
+      "method": "median",
+      "values": {
+        "HEALTH": 22276.73,
+        "HOME": 21656.114999999998,
+        "MOTOR": 22021.78,
+        "TRAVEL": 21949.8
+      }
+    },
+    "sum_insured": {
+      "method": "median",
+      "values": {
+        "HEALTH": 96757.33,
+        "HOME": 94986.175,
+        "MOTOR": 96135.48999999999,
+        "TRAVEL": 95712.08
+      }
+    },
+    "claim_to_sum_insured_ratio": {
+      "method": "median",
+      "values": {
+        "HEALTH": 0.2112,
+        "HOME": 0.21145,
+        "MOTOR": 0.211,
+        "TRAVEL": 0.2102
+      }
+    },
+    "premium_amount": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 21463.64010174244,
+        "HOME": 21464.980633718136,
+        "MOTOR": 21483.010768227425,
+        "TRAVEL": 21568.227768365778
+      }
+    },
+    "document_count": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 4.487001802523533,
+        "HOME": 4.511383678050345,
+        "MOTOR": 4.499665551839465,
+        "TRAVEL": 4.500718284044187
+      }
+    },
+    "required_document_count": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 6.002002803925496,
+        "HOME": 5.984968734968735,
+        "MOTOR": 5.994983277591973,
+        "TRAVEL": 5.984891266656759
+      }
+    },
+    "documents_complete_flag": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.37552573603044265,
+        "HOME": 0.3781866281866282,
+        "MOTOR": 0.3745150501672241,
+        "TRAVEL": 0.3825234061524744
+      }
+    },
+    "police_report_available": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.5519327057881034,
+        "HOME": 0.549743466410133,
+        "MOTOR": 0.5529096989966555,
+        "TRAVEL": 0.546391241888344
+      }
+    },
+    "policy_recent_flag": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.0002002803925495694,
+        "HOME": 0.0002405002405002405,
+        "MOTOR": 0.00026755852842809364,
+        "TRAVEL": 0.0003962946450686085
+      }
+    },
+    "high_claim_ratio_flag": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.02599639495293411,
+        "HOME": 0.025493025493025494,
+        "MOTOR": 0.02585284280936455,
+        "TRAVEL": 0.024867488978055186
+      }
+    },
+    "vehicle_age_years": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 7.466086956521739,
+        "HOME": 7.466086956521739,
+        "MOTOR": 7.466086956521739,
+        "TRAVEL": 7.466086956521739
+      }
+    },
+    "repair_estimate": {
+      "method": "median",
+      "values": {
+        "HEALTH": 19712.785000000003,
+        "HOME": 19712.785000000003,
+        "MOTOR": 19712.785000000003,
+        "TRAVEL": 19712.785000000003
+      }
+    },
+    "property_age_years": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 29.522607022607023,
+        "HOME": 29.522607022607023,
+        "MOTOR": 29.522607022607023,
+        "TRAVEL": 29.522607022607023
+      }
+    },
+    "property_value": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 15451871.109132597,
+        "HOME": 15451871.109132597,
+        "MOTOR": 15451871.109132597,
+        "TRAVEL": 15451871.109132597
+      }
+    },
+    "trip_duration_days": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 46.41947788180512,
+        "HOME": 46.41947788180512,
+        "MOTOR": 46.41947788180512,
+        "TRAVEL": 46.41947788180512
+      }
+    },
+    "baggage_loss_flag": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.0,
+        "HOME": 0.0,
+        "MOTOR": 0.0,
+        "TRAVEL": 0.11903700401248328
+      }
+    },
+    "hospitalization_days": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 15.511916683356699,
+        "HOME": 15.511916683356699,
+        "MOTOR": 15.511916683356699,
+        "TRAVEL": 15.511916683356699
+      }
+    },
+    "pre_existing_condition_flag": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.22411375926296814,
+        "HOME": 0.0,
+        "MOTOR": 0.0,
+        "TRAVEL": 0.0
+      }
+    },
+    "missing_document_count": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 2.013058281594232,
+        "HOME": 1.9812008978675646,
+        "MOTOR": 1.9887959866220737,
+        "TRAVEL": 1.9910338336553228
+      }
+    },
+    "document_completion_ratio": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.6855553489170553,
+        "HOME": 0.6903061701672814,
+        "MOTOR": 0.6888596512183468,
+        "TRAVEL": 0.6884928891059074
+      }
+    },
+    "policy_tenure_years": {
+      "method": "median",
+      "values": {
+        "HEALTH": 3.1666666666666665,
+        "HOME": 3.0833333333333335,
+        "MOTOR": 3.0833333333333335,
+        "TRAVEL": 3.0833333333333335
+      }
+    },
+    "claims_per_policy_year": {
+      "method": "median",
+      "values": {
+        "HEALTH": 0.1875,
+        "HOME": 0.19672131147540986,
+        "MOTOR": 0.19672131147540986,
+        "TRAVEL": 0.1935483870967742
+      }
+    },
+    "claim_delay_high_flag": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.4072100941317845,
+        "HOME": 0.4078884078884079,
+        "MOTOR": 0.405685618729097,
+        "TRAVEL": 0.4072918214692624
+      }
+    },
+    "repair_to_claim_ratio": {
+      "method": "mean",
+      "values": {
+        "HEALTH": 0.8999041153677112,
+        "HOME": 0.8999041153677112,
+        "MOTOR": 0.8999041153677111,
+        "TRAVEL": 0.8999041153677112
+      }
+    },
+    "claim_to_property_value_ratio": {
+      "method": "median",
+      "values": {
+        "HEALTH": 0.0016849967261604436,
+        "HOME": 0.0016849967261604436,
+        "MOTOR": 0.0016849967261604436,
+        "TRAVEL": 0.0016849967261604436
+      }
+    },
+    "claim_per_trip_day": {
+      "method": "median",
+      "values": {
+        "HEALTH": 556.1503225806451,
+        "HOME": 556.1503225806451,
+        "MOTOR": 556.1503225806451,
+        "TRAVEL": 556.1503225806451
+      }
+    },
+    "claim_per_hospital_day": {
+      "method": "median",
+      "values": {
+        "HEALTH": 1689.2556666666667,
+        "HOME": 1689.2556666666667,
+        "MOTOR": 1689.2556666666667,
+        "TRAVEL": 1689.2556666666667
+      }
+    }
+  }
+}

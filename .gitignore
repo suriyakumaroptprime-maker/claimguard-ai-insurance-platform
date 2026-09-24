@@ -1,0 +1,14 @@
+# Secrets
+.env
+database/user_credentials.csv
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Uploaded claim documents
+uploads/
+
+# RAG evaluation datasets are built from real claims (personal data)
+app/rag/evaluation/datasets/

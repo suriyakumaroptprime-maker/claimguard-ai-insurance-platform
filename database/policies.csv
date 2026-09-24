@@ -1,0 +1,21 @@
+policy_no,insurance_type,policy_name,sum_insured,premium,coverage,summary
+HOME-001,HOME,SecureHome Essential,₹25 lakh,"₹5,999",Building + contents,Standard protection for owner-occupied residential property.
+HOME-002,HOME,SecureHome Plus,₹50 lakh,"₹9,499",Building + contents + valuables,Enhanced protection including specified valuables and temporary accommodation.
+HOME-003,HOME,SecureHome Premium,₹1 crore,"₹15,999",Building + contents + valuables,Higher sum insured with broader optional extensions.
+HOME-004,HOME,Tenant Home Protect,₹15 lakh,"₹3,499",Contents + tenant liability,Designed for tenants covering household contents and specified liability.
+HOME-005,HOME,Apartment Shield,₹35 lakh,"₹6,999",Apartment structure + contents,Apartment-focused cover including specified common-area related loss subject to policy terms.
+MOTOR-001,MOTOR,Motor Secure Comprehensive,₹8 lakh,"₹14,500",Own damage + third-party,Private car comprehensive cover with standard own-damage and liability sections.
+MOTOR-002,MOTOR,Motor Secure Plus,₹12 lakh,"₹19,800",Own damage + third-party + add-ons,Comprehensive private car cover with selected add-on options.
+MOTOR-003,MOTOR,TwoWheeler Secure,₹1.5 lakh,"₹4,200",Own damage + third-party,Private two-wheeler comprehensive protection.
+MOTOR-004,MOTOR,Motor Premium Protect,₹20 lakh,"₹31,500",Comprehensive + selected add-ons,Higher-value private car protection with optional extensions.
+MOTOR-005,MOTOR,EV Motor Protect,₹15 lakh,"₹24,900",EV own damage + third-party,Private electric vehicle cover with selected EV-specific extensions.
+TRAVEL-001,TRAVEL,Domestic Travel Basic,₹5 lakh,₹799,Medical + trip assistance,Short-trip domestic travel protection.
+TRAVEL-002,TRAVEL,Domestic Travel Plus,₹10 lakh,"₹1,299",Medical + baggage + trip assistance,Broader domestic travel cover with baggage benefits.
+TRAVEL-003,TRAVEL,International Travel Essential,₹50 lakh,"₹3,999",Overseas medical + assistance,International travel protection for eligible destinations.
+TRAVEL-004,TRAVEL,International Travel Premium,₹1 crore,"₹6,999",Medical + baggage + trip disruption,Higher overseas medical limit and selected travel disruption benefits.
+TRAVEL-005,TRAVEL,Student Travel Protect,₹75 lakh,"₹5,499",Medical + baggage + student assistance,"Designed for students travelling abroad, subject to destination and age conditions."
+HEALTH-001,HEALTH,HealthCare Basic,₹5 lakh,"₹8,900",Hospitalisation,Individual hospitalisation cover with defined waiting periods and exclusions.
+HEALTH-002,HEALTH,HealthCare Plus,₹10 lakh,"₹14,800",Hospitalisation + day care,Broader individual cover with higher sum insured.
+HEALTH-003,HEALTH,Family Health Protect,₹15 lakh,"₹21,500",Family floater,Family-floater hospitalisation protection for eligible dependants.
+HEALTH-004,HEALTH,HealthCare Premium,₹25 lakh,"₹31,900",Hospitalisation + selected advanced treatments,Higher-limit health protection subject to policy conditions.
+HEALTH-005,HEALTH,Senior Health Shield,₹10 lakh,"₹27,500",Senior hospitalisation,Senior-focused health protection with age-specific underwriting and conditions.

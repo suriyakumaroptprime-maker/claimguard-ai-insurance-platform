@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0a1128;
+  --color-navy-hover: #18214a;
+  --color-brand: #00d2c4;
+  --color-brand-text: #01bab1;
+
+  /* Workflow chart animations */
+  --animate-flow-down: flow-down 0.7s linear infinite;
+  --animate-pop: pop 0.45s ease-out;
+  --animate-glow: glow 1.6s ease-in-out infinite;
+
+  @keyframes flow-down {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: 0 12px;
+    }
+  }
+
+  @keyframes pop {
+    0% {
+      transform: scale(0.6);
+      opacity: 0;
+    }
+    70% {
+      transform: scale(1.12);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes glow {
+    0%,
+    100% {
+      box-shadow: 0 0 0 0 rgb(13 148 136 / 0.35);
+    }
+    50% {
+      box-shadow: 0 0 0 8px rgb(13 148 136 / 0);
+    }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-navy);
+}

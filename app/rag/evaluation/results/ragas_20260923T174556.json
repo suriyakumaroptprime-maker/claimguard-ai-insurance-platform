@@ -1,0 +1,116 @@
+{
+  "evaluated_at": "2026-09-23T17:45:56+00:00",
+  "samples": 4,
+  "summary": {
+    "faithfulness": {
+      "mean": 0.2333,
+      "scored": 4,
+      "skipped": 0,
+      "errors": 0
+    },
+    "answer_relevancy": {
+      "mean": 0.6736,
+      "scored": 4,
+      "skipped": 0,
+      "errors": 0
+    },
+    "context_precision": {
+      "mean": 1.0,
+      "scored": 4,
+      "skipped": 0,
+      "errors": 0
+    },
+    "context_recall": {
+      "mean": null,
+      "scored": 0,
+      "skipped": 4,
+      "errors": 0
+    }
+  },
+  "results": [
+    {
+      "sample_id": "claim-14a2669a-ca92-4b8e-a9fd-04190c290709",
+      "claim_id": "14a2669a-ca92-4b8e-a9fd-04190c290709",
+      "policy_no": "HEALTH-004",
+      "has_reference": false,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.0
+        },
+        "answer_relevancy": {
+          "score": 0.7451
+        },
+        "context_precision": {
+          "score": 1.0,
+          "variant": "without_reference"
+        },
+        "context_recall": {
+          "skipped": "no reference_answer for this sample"
+        }
+      }
+    },
+    {
+      "sample_id": "claim-71b084f6-6e58-4bac-89eb-1974505929c6",
+      "claim_id": "71b084f6-6e58-4bac-89eb-1974505929c6",
+      "policy_no": "HEALTH-004",
+      "has_reference": false,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.4
+        },
+        "answer_relevancy": {
+          "score": 0.6487
+        },
+        "context_precision": {
+          "score": 1.0,
+          "variant": "without_reference"
+        },
+        "context_recall": {
+          "skipped": "no reference_answer for this sample"
+        }
+      }
+    },
+    {
+      "sample_id": "claim-1aca8822-d813-48d5-95fb-7ef9da309b44",
+      "claim_id": "1aca8822-d813-48d5-95fb-7ef9da309b44",
+      "policy_no": "HEALTH-004",
+      "has_reference": false,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.2
+        },
+        "answer_relevancy": {
+          "score": 0.6531
+        },
+        "context_precision": {
+          "score": 1.0,
+          "variant": "without_reference"
+        },
+        "context_recall": {
+          "skipped": "no reference_answer for this sample"
+        }
+      }
+    },
+    {
+      "sample_id": "claim-11632142-ea78-4d29-aeea-fae2194fa201",
+      "claim_id": "11632142-ea78-4d29-aeea-fae2194fa201",
+      "policy_no": "HEALTH-004",
+      "has_reference": false,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.3333
+        },
+        "answer_relevancy": {
+          "score": 0.6475
+        },
+        "context_precision": {
+          "score": 1.0,
+          "variant": "without_reference"
+        },
+        "context_recall": {
+          "skipped": "no reference_answer for this sample"
+        }
+      }
+    }
+  ]
+}

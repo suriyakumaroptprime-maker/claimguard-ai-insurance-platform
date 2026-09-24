@@ -1,0 +1,76 @@
+[project]
+name = "claimguard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "suriya S", email = "suriyakumar.optprime@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.141.1",
+    "groq>=1.7.0",
+    "joblib>=1.6.0",
+    "langchain-community<0.4",
+    "langgraph>=1.2.12",
+    "langsmith>=0.14.0",
+    "numpy>=2.4.6",
+    "openai>=3.3.0",
+    "pandas>=3.0.6",
+    "pgvector>=0.5.0",
+    "prometheus-client>=0.26.0",
+    "psycopg[binary,pool]>=3.3.6",
+    "pyjwt>=2.14.0",
+    "pymupdf>=1.28.2",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.2.3",
+    "python-multipart>=0.0.32",
+    "ragas>=0.4.3",
+    "rapidocr-onnxruntime>=1.4.4",
+    "scikit-learn>=1.9.1",
+    "sentence-transformers>=6.1.0",
+    "torch>=2.14.0",
+    "uvicorn[standard]>=0.53.0",
+]
+
+[project.scripts]
+claimguard = "app:main"
+
+[build-system]
+requires = ["uv_build>=0.12.4,<0.13.0"]
+build-backend = "uv_build"
+
+# Application code lives in the top-level app/ package.
+[tool.uv.build-backend]
+module-name = "app"
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+training = [
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2",
+    "xgboost>=3.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+# CPU-only PyTorch (used for the BGE embedding model). Avoids ~3 GB of CUDA
+# libraries in the Linux Docker image; inference runs on CPU.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[tool.uv]
+# Local `uv sync` installs everything; the Docker image skips dev and training
+# (training/EDA libraries are not used by the running API).
+default-groups = ["dev", "training"]
